@@ -1,0 +1,158 @@
+:root {
+  --bg: #f3f6ff;
+  --card: #ffffff;
+  --accent: #2b7cff;
+  --text: #222;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 28px 12px 6px;
+
+  h1 {
+    margin: 0;
+    font-size: 1.6rem;
+  }
+
+  .subtitle {
+    margin: 6px 0 0;
+    color: #555;
+    font-size: 0.95rem;
+  }
+}
+
+main {
+  flex: 1;
+  max-width: 1100px;
+  margin: 18px auto;
+  padding: 0 12px;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  justify-content: center;
+
+  input {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #d7dbe8;
+    min-width: 220px;
+  }
+
+  button {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    cursor: pointer;
+  }
+
+  #status {
+    min-width: 160px;
+    color: #333;
+    font-size: 0.95rem;
+  }
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 6px 18px rgba(30, 50, 90, 0.06);
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+
+  img {
+    width: 96px;
+    height: 96px;
+    border-radius: 8px;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+
+  .info {
+    flex: 1;
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 6px 8px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    margin-top: 8px;
+
+    &.status {
+      background: #eef7ff;
+      color: var(--accent);
+      border: 1px solid #d7e9ff;
+    }
+
+    &.species {
+      background: #f6f6f9;
+      color: #333;
+      border: 1px solid #eee;
+      margin-left: 8px;
+    }
+  }
+
+  p {
+    margin: 8px 0 0;
+    color: #555;
+    font-size: 0.92rem;
+  }
+}
+
+footer {
+  text-align: center;
+  padding: 18px 6px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 520px) {
+  .cards {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+
+  .card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    img {
+      width: 140px;
+      height: 140px;
+    }
+  }
+}

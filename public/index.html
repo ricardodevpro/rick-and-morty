@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rick & Morty Characters - API Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Rick & Morty - Personagens</h1>
+      <p class="subtitle">
+        Consumo de API pública e criação de cards dinâmicos (fetch + DOM).
+      </p>
+    </header>
+
+    <main>
+      <section class="controls">
+        <input id="search" placeholder="Pesquisar por nome (ex: Rick)" />
+        <button id="btnSearch">Buscar</button>
+        <button id="btnLoadMore">Carregar mais</button>
+        <div id="status"></div>
+      </section>
+
+      <section id="cards" class="cards" aria-live="polite"></section>
+    </main>
+
+    <footer>
+      <small
+        >Dados via
+        <a href="https://rickandmortyapi.com/" target="_blank" rel="noopener"
+          >Rick and Morty API</a
+        ></small
+      >
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
